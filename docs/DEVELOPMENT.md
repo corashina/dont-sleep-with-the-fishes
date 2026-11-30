@@ -2,7 +2,7 @@
 
 [Game overview](../README.md) · [Architecture](ARCHITECTURE.md) · [Assets](ASSETS.md)
 
-Read [AGENTS.md](../AGENTS.md) before editing. Read the [visual style guide](../VISUAL_STYLE_GUIDE.md) before player-facing visual changes.
+Read the [visual style guide](../VISUAL_STYLE_GUIDE.md) before player-facing visual changes.
 Use the repository's stop-slop writing rule for documentation and UI text.
 
 ## Setup
@@ -42,7 +42,7 @@ Pass test paths to run a focused check:
 bun run test tests/SurvivalSession.test.ts tests/SurvivalSaveStore.test.ts
 ```
 
-Choose checks for the changed behavior. Rate proposed new tests before writing them, as required by AGENTS.md.
+Choose checks for the changed behavior.
 For documentation edits, check relative links, source paths, commands, and `git diff --check`.
 
 ## Inspect the game

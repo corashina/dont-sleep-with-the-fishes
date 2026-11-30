@@ -45,4 +45,4 @@ Open the URL printed by Vite. See [Development](docs/DEVELOPMENT.md) for checks 
 | [Assets](docs/ASSETS.md) | Sources, licenses, import tools, and asset checks. |
 | [Water rendering](docs/WATER_RENDERING.md) | Ocean geometry, shading, captures, and quality settings. |
 
-Built with TypeScript, Three.js, and Rapier. Read [AGENTS.md](AGENTS.md) before making changes.
+Built with TypeScript, Three.js, and Rapier.

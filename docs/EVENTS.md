@@ -101,4 +101,3 @@ Inspection starts a prepared survival run; it does not prove that normal selecti
 
 Useful checks include [survivalEvents](../tests/survivalEvents.test.ts), [eventSelectionCoverage](../tests/eventSelectionCoverage.test.ts), and [eventResolver](../tests/eventResolver.test.ts).
 For scene changes, check [EventPresentationRegistry](../tests/EventPresentationRegistry.test.ts) and [EventPresentationDisposal](../tests/EventPresentationDisposal.test.ts).
-Follow the test-importance rule in [AGENTS.md](../AGENTS.md) before adding tests.
